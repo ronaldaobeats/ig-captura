@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Acesso Antecipado — Lucca Cafés Especiais</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@200;300;400;500;600&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ─── HERO ─── -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span>Lucca Cafés Especiais &nbsp;/&nbsp; Lista de Lançamentos</span>
+    </div>
+    <h1>O extraordinário<br><em>leva tempo.</em></h1>
+    <p class="hero-sub">
+      Lotes de pontuação excepcional rendem poucas dezenas de sacas por safra. Os primeiros a saber são os que já estão na lista.
+    </p>
+  </div>
+</section>
+
+<!-- ─── STRIP EDITORIAL ─── -->
+<section class="strip reveal">
+  <div class="strip-inner">
+    <div class="strip-item">
+      <span class="strip-num">2002</span>
+      <span class="strip-label">Ano de fundação</span>
+    </div>
+    <div class="strip-item">
+      <span class="strip-num">Rastreabilidade</span>
+      <span class="strip-label">Até a origem</span>
+    </div>
+    <div class="strip-item live">
+      <span class="strip-num"><span class="live-dot"></span><span id="counter-display">47</span></span>
+      <span class="strip-label">Lista de Acesso</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TENSÃO ─── -->
+<section class="tension reveal">
+  <div class="tension-wrap">
+    <div class="tension-left">
+      <h2>A natureza não negocia<br>com o calendário.</h2>
+    </div>
+    <div class="tension-right">
+      <p>
+        Quando um lote excepcional chega ao nosso estoque, ele some antes de qualquer anúncio público. Esta lista existe para as pessoas que entendem que raridade não espera.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FORMULÁRIO ─── -->
+<section class="form-section reveal" id="reserva">
+  <div class="form-wrap">
+    <div class="form-left reveal">
+      <p class="form-left-tag">lista</p>
+      <h2>Acesso prioritário<br>às próximas<br>aberturas.</h2>
+      <ul class="form-details">
+        <li>Prioridade na fila de espera</li>
+        <li>Reserva sem compromisso de compra</li>
+        <li>Listas aprovadas manualmente pela equipe</li>
+        <li>Nenhum e-mail desnecessário. Só quando há algo relevante</li>
+      </ul>
+    </div>
+
+    <div class="form-card reveal">
+      <div class="input-group">
+        <label>Nome</label>
+        <input type="text" id="nome" placeholder="Como devemos te chamar">
+      </div>
+      <div class="input-group">
+        <label>E-mail</label>
+        <input type="email" id="email" placeholder="Tudo onde acontece">
+      </div>
+      <div class="input-group">
+        <label>WhatsApp</label>
+        <input type="tel" id="whats" placeholder="(00) 00000-0000">
+        <span class="micro-copy">Enquanto durarem os grãos.</span>
+      </div>
+
+      <div class="form-scarcity">
+        <div class="scarcity-bar-wrap">
+          <div class="scarcity-bar-fill"></div>
+        </div>
+        <span class="scarcity-text"></span>
+      </div>
+
+      <button class="btn-submit" onclick="capturarLead()">Enviar</button>
+
+      <p class="form-approval">
+        O extraordinário não se repete. <br> Por isso avisamos antes.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── OUTRO ─── -->
+<footer class="outro reveal">
+  <span class="outro-brand">Lucca Cafés Especiais</span>
+  <span class="outro-sub">O maior garimpo do Brasil</span>
+</footer>
+
+<!-- TOAST -->
+<div id="toast" class="toast">enviado.</div>
+
+<!-- POPUP -->
+<div class="popup-overlay" id="popupReceita">
+  <div class="popup-card">
+    <button class="popup-close" onclick="fecharPopup()">×</button>
+    <span class="popup-tag">Enquanto você aguarda</span>
+    <h3>Nossa extração<br>de referência.</h3>
+    <p>O método que usamos internamente para avaliar novos lotes. Disponível para quem está na lista.</p>
+    <input type="email" id="email-receita" class="popup-input" placeholder="Seu e-mail">
+    <button class="popup-btn" onclick="enviarReceita()">Acessar o método →</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
